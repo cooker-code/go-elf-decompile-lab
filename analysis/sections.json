@@ -1,0 +1,72 @@
+{
+  "": {
+    "address": 0,
+    "offset": 0,
+    "size": 0
+  },
+  ".text": {
+    "address": 4198400,
+    "offset": 4096,
+    "size": 567952
+  },
+  ".rodata": {
+    "address": 4767744,
+    "offset": 573440,
+    "size": 268119
+  },
+  ".typelink": {
+    "address": 5035872,
+    "offset": 841568,
+    "size": 1552
+  },
+  ".itablink": {
+    "address": 5037440,
+    "offset": 843136,
+    "size": 192
+  },
+  ".gosymtab": {
+    "address": 5037632,
+    "offset": 843328,
+    "size": 0
+  },
+  ".gopclntab": {
+    "address": 5037632,
+    "offset": 843328,
+    "size": 444952
+  },
+  ".go.buildinfo": {
+    "address": 5484544,
+    "offset": 1290240,
+    "size": 464
+  },
+  ".noptrdata": {
+    "address": 5485024,
+    "offset": 1290720,
+    "size": 21696
+  },
+  ".data": {
+    "address": 5506720,
+    "offset": 1312416,
+    "size": 17328
+  },
+  ".bss": {
+    "address": 5524064,
+    "offset": 1329760,
+    "size": 392016
+  },
+  ".noptrbss": {
+    "address": 5916096,
+    "offset": 1721792,
+    "size": 14944
+  },
+  ".note.go.buildid": {
+    "address": 4198300,
+    "offset": 3996,
+    "size": 100
+  },
+  ".shstrtab": {
+    "address": 0,
+    "offset": 1331200,
+    "size": 152
+  }
+}

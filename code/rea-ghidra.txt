@@ -1,0 +1,171 @@
+/* main::main.main @ 0x48b6e0 | REA / Ghidra 12.2
+   evidence_id: ev_cd6cf26b2c3b727fc5d48b81855fd6c12dd78ab48376f3db78b36e71ede38abf */
+
+/* Golang function info: {@address 0053a7c0 "Flags: []"}
+   Golang source: /home/runner/work/hello-cli/hello-cli/main.go:12
+   Golang stacktrace signature: func main.main() ??? */
+
+void main::main_main(undefined8 param_1,undefined8 param_2)
+
+{
+  int code;
+  undefined8 extraout_RBX;
+  undefined1 uStack0000000000000000;
+  
+  while (&uStack0000000000000000 <= CURRENT_G.stackguard0) {
+    runtime::runtime_morestack_noctxt();
+    param_2 = extraout_RBX;
+  }
+  if (DAT_00544ce8 == 0) {
+                    /* WARNING: Subroutine does not return */
+    runtime::runtime_panicSliceB(1,param_2,0);
+  }
+  code = main_run(&os::_os_File__implements__io_Writer__itab,DAT_00544a70,
+                  &os::_os_File__implements__io_Writer__itab,DAT_00544a78,
+                  DAT_00544ce0 + (uint)((dword)(-(DAT_00544cf0 + -1) >> 0x3f) & 0x10),
+                  DAT_00544ce8 + -1);
+  os::os_Exit(code);
+  return;
+}
+
+/* main::main.run @ 0x48b760 | REA / Ghidra 12.2
+   evidence_id: ev_a7dbe0fa1d035703e0d25dfb697418018418063b37888a944e05b2cb75367c7f */
+
+/* WARNING: Removing unreachable block (ram,0x0048b7f4) */
+/* WARNING: Removing unreachable block (ram,0x0048b82e) */
+/* Golang function info: {@address 0053a800 "Flags: []"}
+   Golang source: /home/runner/work/hello-cli/hello-cli/main.go:16
+   Golang stacktrace signature: func main.run(struct? {8, 8}, struct? {8, 8}, struct? {8, 8, 8}) ???
+    */
+
+undefined1  [24]
+main::main_run(io_Writer_itab *param_1,unsafe_Pointer param_2,io_Writer_itab *param_3,
+              unsafe_Pointer param_4,undefined8 param_5,undefined8 param_6,undefined8 param_7)
+
+{
+  undefined1 auVar1 [24];
+  undefined1 auVar2 [24];
+  io_Writer w;
+  io_Writer w_00;
+  io_Writer w_01;
+  io_Writer w_02;
+  undefined *puVar3;
+  flag_FlagSet *self;
+  struct___F_uintptr__R__flag_FlagSet__ *psVar4;
+  bool *pbVar5;
+  undefined1 auVar6 [24];
+  undefined1 auVar7 [24];
+  internal_abi_Type *piVar8;
+  undefined8 uVar9;
+  undefined1 auVar10 [16];
+  string val;
+  multireturn_int_error_ mVar11;
+  string format;
+  string format_00;
+  __any a;
+  __any a_00;
+  __any a_01;
+  __any a_02;
+  undefined1 uStack0000000000000000;
+  io_Writer_itab *piStack0000000000000008;
+  unsafe_Pointer pvStack0000000000000010;
+  io_Writer_itab *piStack0000000000000018;
+  unsafe_Pointer pvStack0000000000000020;
+  undefined8 uStack0000000000000028;
+  undefined8 uStack0000000000000030;
+  undefined8 uStack0000000000000038;
+  internal_abi_Type *local_18;
+  string *psStack_10;
+  
+  piVar8 = (internal_abi_Type *)0x0;
+  uVar9 = 0;
+  piStack0000000000000008 = param_1;
+  piStack0000000000000018 = param_3;
+  pvStack0000000000000010 = param_2;
+  uStack0000000000000028 = param_5;
+  pvStack0000000000000020 = param_4;
+  uStack0000000000000030 = param_6;
+  uStack0000000000000038 = param_7;
+  while (&uStack0000000000000000 <= CURRENT_G.stackguard0) {
+    runtime::runtime_morestack_noctxt();
+  }
+  self = runtime::runtime_newobject(&flag::flag_FlagSet___Struct_type.Type);
+  (self->name).len = 5;
+  (self->name).str = &DAT_004a86bb;
+  self->errorHandling = 0;
+  psVar4 = runtime::runtime_newobject(&struct___F_uintptr__R__flag_FlagSet_____Struct_type.Type);
+  psVar4->F = (uintptr)flag::flag___FlagSet__defaultUsage_fm;
+  psVar4->R = self;
+  self->Usage = (func__ *)psVar4;
+  puVar3 = PTR_DAT_005407a8;
+  (self->output).tab = (io_Writer_itab *)PTR_io_discard__implements__io_Writer__itab_005407a0;
+  (self->output).data = puVar3;
+  pbVar5 = runtime::runtime_newobject(&bool___Bool_type);
+  flag::flag___FlagSet__Var(self);
+  *pbVar5 = false;
+  flag::flag___FlagSet__Var(self);
+  auVar10 = flag::flag___FlagSet__Parse(self);
+  psStack_10 = auVar10._8_8_;
+  if (auVar10._0_8_ != 0) {
+    local_18 = *(internal_abi_Type **)(auVar10._0_8_ + 8);
+    w_01.data = pvStack0000000000000020;
+    w_01.tab = piStack0000000000000018;
+    format.len = 10;
+    format.str = "hello: %v\n";
+    a.len = 1;
+    a.array = (any *)&local_18;
+    a.cap = 1;
+    mVar11 = fmt::fmt_Fprintf(w_01,format,a);
+    auVar6._8_8_ = mVar11.~r1.tab;
+    auVar6._0_8_ = 2;
+    auVar6._16_8_ = mVar11.~r1.data;
+    return auVar6;
+  }
+  local_18 = piVar8;
+  psStack_10 = (string *)uVar9;
+  if ((self->args).len != 0) {
+    psStack_10 = runtime::runtime_convTstring(*(self->args).array);
+    local_18 = &string___String_type;
+    w_02.data = pvStack0000000000000020;
+    w_02.tab = piStack0000000000000018;
+    format_00.len = 0x1f;
+    format_00.str = "hello: unexpected argument: %s\n";
+    a_00.len = 1;
+    a_00.array = (any *)&local_18;
+    a_00.cap = 1;
+    mVar11 = fmt::fmt_Fprintf(w_02,format_00,a_00);
+    auVar7._8_8_ = mVar11.~r1.tab;
+    auVar7._0_8_ = 2;
+    auVar7._16_8_ = mVar11.~r1.data;
+    return auVar7;
+  }
+  if (*pbVar5 == false) {
+    local_18 = &string___String_type;
+    psStack_10 = &gostr_Hello__world_;
+    w_00.data = pvStack0000000000000010;
+    w_00.tab = piStack0000000000000008;
+    a_02.len = 1;
+    a_02.array = (any *)&local_18;
+    a_02.cap = 1;
+    mVar11 = fmt::fmt_Fprintln(w_00,a_02);
+    auVar2._16_8_ = 0;
+    auVar2._0_8_ = mVar11.~r1.tab;
+    auVar2._8_8_ = mVar11.~r1.data;
+    return auVar2 << 0x40;
+  }
+  val.len = gostr_v0_1_2.len;
+  val.str = gostr_v0_1_2.str;
+  psStack_10 = runtime::runtime_convTstring(val);
+  local_18 = &string___String_type;
+  w.data = pvStack0000000000000010;
+  w.tab = piStack0000000000000008;
+  a_01.len = 1;
+  a_01.array = (any *)&local_18;
+  a_01.cap = 1;
+  mVar11 = fmt::fmt_Fprintln(w,a_01);
+  auVar1._16_8_ = 0;
+  auVar1._0_8_ = mVar11.~r1.tab;
+  auVar1._8_8_ = mVar11.~r1.data;
+  return auVar1 << 0x40;
+}
+

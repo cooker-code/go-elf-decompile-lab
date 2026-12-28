@@ -1,0 +1,14 @@
+go1.22.12
+path	github.com/dongzhenye/hello-cli
+mod	github.com/dongzhenye/hello-cli	(devel)	
+build	-buildmode=exe
+build	-compiler=gc
+build	-ldflags="-s -w -X main.version=v0.1.2"
+build	CGO_ENABLED=0
+build	GOARCH=amd64
+build	GOOS=linux
+build	GOAMD64=v1
+build	vcs=git
+build	vcs.revision=26be6a66b427f543a3450fa64eb206d848299921
+build	vcs.time=2025-10-14T05:18:12Z
+build	vcs.modified=false

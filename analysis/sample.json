@@ -1,0 +1,22 @@
+{
+  "sample": "hello-cli_v0.1.2_linux_amd64",
+  "size": 1331352,
+  "sha256": "ba291161bc35882bf4c9adec9c6ef64fef96f2d16148e987217e779f93097f0d",
+  "format": "ELF64 little-endian x86-64",
+  "go_version": "go1.22.12",
+  "go_function_count": 1660,
+  "source_file_count": 217,
+  "application_functions": [
+    {
+      "name": "main.main",
+      "start": 4765408,
+      "end": 4765536
+    },
+    {
+      "name": "main.run",
+      "start": 4765536,
+      "end": 4766351
+    }
+  ],
+  "execution": "Static analysis only; target not executed by this script"
+}

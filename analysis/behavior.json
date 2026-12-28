@@ -1,0 +1,55 @@
+{
+  "environment": {
+    "platform": "linux",
+    "container_arch": "arm64"
+  },
+  "results": [
+    {
+      "args": [],
+      "exit_code": 0,
+      "stdout": "Hello, world!\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "v0.1.2\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "v0.1.2\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "--unknown"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "hello: flag provided but not defined: -unknown\n"
+    },
+    {
+      "args": [
+        "Alice"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "hello: unexpected argument: Alice\n"
+    },
+    {
+      "args": [
+        "--version",
+        "Alice"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "hello: unexpected argument: Alice\n"
+    }
+  ]
+}
